@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "dibuat": "2026-11-25T14:14:17.551Z",
+ "dibuat": "2026-11-29T05:07:54.840Z",
  "lib": {
   "AksesGrup.js": [
    "MODE_GRUP",
@@ -11,6 +11,10 @@
   "Album.js": [
    "anggotaAlbum",
    "cariInduk",
+   "isiMedia",
+   "jumlahHarapAlbum",
+   "ringkasAlbum",
+   "tungguAnggotaAlbum",
    "unduhAnggota"
   ],
   "AturPerintah.js": [
@@ -403,6 +407,12 @@
    "renderToko",
    "rupiah",
    "simpanGambar"
+  ],
+  "Target.js": [
+   "bersihJid",
+   "isLidUser",
+   "lidKeNomor",
+   "targetDanJumlah"
   ],
   "TeleponAI.js": [
    "BAHASA",
