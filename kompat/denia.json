@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "dibuat": "2026-12-17T07:53:25.166Z",
+ "dibuat": "2026-12-17T12:44:02.882Z",
  "lib": {
   "AksesGrup.js": [
    "MODE_GRUP",
@@ -243,14 +243,6 @@
    "keamanan",
    "rapikanKeamanan"
   ],
-  "kompat/baileys-lama.mjs": [
-   "GroupSettingChange",
-   "MessageType",
-   "Mimetype",
-   "Presence",
-   "WA_MESSAGE_STUB_TYPES",
-   "default"
-  ],
   "Kompat.js": [
    "AKAR_KOMPAT",
    "LIB_KOMPAT",
@@ -269,6 +261,14 @@
    "pesanKompat",
    "run",
    "siapMuat"
+  ],
+  "kompat/baileys-lama.mjs": [
+   "GroupSettingChange",
+   "MessageType",
+   "Mimetype",
+   "Presence",
+   "WA_MESSAGE_STUB_TYPES",
+   "default"
   ],
   "KuisMatematika.js": [
    "TINGKAT_MTK",
@@ -378,6 +378,11 @@
    "kirimPerintah",
    "simpanDaftar",
    "simpanMedia"
+  ],
+  "PesanStatus.js": [
+   "JEDA_MS",
+   "bilah",
+   "pesanStatus"
   ],
   "Request.js": [
    "request"
