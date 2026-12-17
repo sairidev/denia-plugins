@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "dibuat": "2026-11-29T05:07:54.840Z",
+ "dibuat": "2026-12-17T07:53:25.166Z",
  "lib": {
   "AksesGrup.js": [
    "MODE_GRUP",
@@ -16,6 +16,16 @@
    "ringkasAlbum",
    "tungguAnggotaAlbum",
    "unduhAnggota"
+  ],
+  "AmEdit.js": [
+   "MAKS_BERKAS_MB",
+   "POLA_AM",
+   "SESI_MENIT",
+   "ambilSesi",
+   "cekMuat",
+   "hapusSesi",
+   "isiRender",
+   "mulaiSesi"
   ],
   "AturPerintah.js": [
    "BERKAS_ATUR",
@@ -784,7 +794,10 @@
   "allmenu",
   "allowbot",
   "amdl",
+  "amedit",
   "amfind",
+  "amrender",
+  "amtemplate",
   "anime",
   "antibot",
   "antidelete",
@@ -917,6 +930,7 @@
   "drunk",
   "earrape",
   "echo",
+  "editam",
   "editfoto",
   "editimage",
   "enable",
@@ -1106,6 +1120,7 @@
   "remindme",
   "remini",
   "removebg",
+  "renderam",
   "rent",
   "rental",
   "resetabsen",
@@ -1349,6 +1364,8 @@
   "aio.js",
   "akses-grup.js",
   "alight-motion.js",
+  "am-edit.js",
+  "am-render.js",
   "anime-search.js",
   "brat-variant.js",
   "brat.js",
