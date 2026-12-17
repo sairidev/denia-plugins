@@ -1,6 +1,6 @@
 {
  "versi": 1,
- "dibuat": "2026-12-17T12:44:02.882Z",
+ "dibuat": "2026-12-17T15:32:45.500Z",
  "lib": {
   "AksesGrup.js": [
    "MODE_GRUP",
@@ -26,6 +26,16 @@
    "hapusSesi",
    "isiRender",
    "mulaiSesi"
+  ],
+  "AmTunggu.js": [
+   "JEDA_MS",
+   "MAKS_MENIT",
+   "barisStatus",
+   "catat",
+   "hapus",
+   "kartuRender",
+   "lanjutkanRender",
+   "pantauRender"
   ],
   "AturPerintah.js": [
    "BERKAS_ATUR",
@@ -243,6 +253,14 @@
    "keamanan",
    "rapikanKeamanan"
   ],
+  "kompat/baileys-lama.mjs": [
+   "GroupSettingChange",
+   "MessageType",
+   "Mimetype",
+   "Presence",
+   "WA_MESSAGE_STUB_TYPES",
+   "default"
+  ],
   "Kompat.js": [
    "AKAR_KOMPAT",
    "LIB_KOMPAT",
@@ -261,14 +279,6 @@
    "pesanKompat",
    "run",
    "siapMuat"
-  ],
-  "kompat/baileys-lama.mjs": [
-   "GroupSettingChange",
-   "MessageType",
-   "Mimetype",
-   "Presence",
-   "WA_MESSAGE_STUB_TYPES",
-   "default"
   ],
   "KuisMatematika.js": [
    "TINGKAT_MTK",
