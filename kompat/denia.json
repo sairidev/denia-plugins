@@ -544,6 +544,15 @@
    "sesiPemain",
    "sisaDetik",
    "tanganiPesan"
+  ],
+  "TemplateTunggu.js": [
+   "JEDA_MS",
+   "MAKS_MENIT",
+   "barisStatus",
+   "catat",
+   "kartu",
+   "lanjutkanTemplate",
+   "pantauTemplate"
   ]
  },
  "npm": [
